@@ -1,3 +1,3 @@
-# Humbird — support & privacy
+# Guitar Tuner & Wrist Metronome — support & privacy
 
-Pages for the Humbird iOS app: https://somefork2.github.io/humbird-support/
+Pages for the iOS app: https://somefork2.github.io/humbird-support/
